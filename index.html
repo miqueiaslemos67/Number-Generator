@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorteador de Números</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Roboto+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <!-- COLUNA ESQUERDA -->
+      <section class="content">
+        <header class="brand">
+          <img src="img/logo.svg" alt="Logo" />
+        </header>
+
+        <span class="badge">ONLINE • GRATUITO</span>
+
+        <h1>
+          SORTEADOR <br />
+          DE NÚMEROS
+        </h1>
+
+        <div class="faq">
+          <p class="faq-icon">
+            <img id="frame1" src="img/frame.svg" alt="frame" />
+            <strong>Como funciona o sorteador?</strong><br />
+            O sorteador utiliza um algoritmo de geração aleatória <br />para
+            criar números dentro do intervalo definido.
+          </p>
+
+          <p class="faq-icon">
+            <img id="frame2" src="img/frame.svg" alt="frame" />
+            <strong>Posso escolher o intervalo?</strong><br />
+            Sim! Defina o valor mínimo e máximo para o sorteio.
+          </p>
+        </div>
+      </section>
+
+      <!-- CARD (MESMO CONTAINER, DOIS ESTADOS) -->
+      <section class="card">
+        <!-- ESTADO: FORMULÁRIO -->
+        <div class="card-draw active">
+          <h2>QUERO SORTEAR:</h2>
+
+          <p class="description">
+            Defina o intervalo e a quantidade de números, clique em
+            <strong>“Sortear”</strong> e veja os resultados na tela.
+          </p>
+
+          <div class="inputs">
+            <div class="input-group">
+              <label>NÚMEROS</label>
+              <input type="number" />
+            </div>
+
+            <div class="input-group">
+              <label>DE</label>
+              <input type="number" />
+            </div>
+
+            <div class="input-group">
+              <label>ATÉ</label>
+              <input type="number" />
+            </div>
+          </div>
+
+          <label class="checkbox">
+            <input type="checkbox" />
+            <span class="check"></span>
+            Não repetir número
+          </label>
+
+          <button class="button" id="btnSortear">SORTEAR <span>→</span></button>
+        </div>
+
+        <!-- ESTADO: RESULTADO -->
+        <div class="card-result">
+          <h2 class="result-title">RESULTADO DO SORTEIO</h2>
+          <span class="result-subtitle">1º RESULTADO</span>
+
+          <div class="result-numbers">
+            <!-- números via JS -->
+          </div>
+
+          <button class="button secondary" id="btnAgain">
+            SORTEAR NOVAMENTE <span id="refresher">⟳</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
